@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4 (2026-12-14)
+- WireDag Pro is now a subscription: ¥3.9 / month in mainland China (WeChat Pay) or $19.9 / year elsewhere (card), with a 7-day free trial for first-time subscribers (nothing is charged on the day you sign up; cancel any time). The one-time purchase is no longer sold; earlier one-time purchases remain valid forever.
+- The 7-day trial without an account is gone: WireDag's features need Pro from the first use. Without Pro, commands exit with code 2 and print `proRequired` (was `trialExpired`), the canvas API answers 402 `{"error":"proRequired"}`, and MCP tools say that WireDag needs Pro instead of "the trial has ended".
+
 ## 0.2.3 (2026-12-11)
 
 - New store title "Visual Data Pipeline & DAG Workflow · WireDag", with a description and search keywords picked by what people type in each store.

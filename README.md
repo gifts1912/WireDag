@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/wiredag.html"><strong>产品主页</strong></a> · <a href="https://www.zhiyuanv.com/billing/purchase/wiredag-pro"><strong>Pro 终身买断</strong></a>
+    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/wiredag.html"><strong>产品主页</strong></a> · <a href="https://www.zhiyuanv.com/billing/purchase/wiredag-pro"><strong>开通 Pro</strong></a>
   </p>
 
   <p>
@@ -74,7 +74,7 @@ npx -y wiredag-mcp@latest explain --exp experiment.wiredag.yaml
 - 声明为 `deterministic: true` 的模块若读取了未在 `externalInputs` 声明的外部可变文件、系统时钟或网络接口，内容寻址缓存将无法感知外部变化（请显式声明 `externalInputs` 或设为 `deterministic: false`）。
 - 100% 纯本机运行，源码、实验 YAML、Arrow 缓存表与运行日志均保存在本地工作区。
 
-免登录免费试用 7 天，之后 **WireDag Pro** 一次买断 ¥59.9（微信支付）/ \$29.9（银行卡），同一账号多设备多 IDE 通用，无订阅续费。详见 [LICENSE.md](LICENSE.md)。
+使用 WireDag 需要开通 **WireDag Pro**：连续包月 ¥3.9 / 月（微信支付，自动续费），海外连续包年 \$19.9 / 年（银行卡）。新用户首次订阅免费试用 7 天：签约（或在结账页填卡）当天不扣费，7 天后才扣首期，试用期内取消不收费。可随时取消，取消后可用到已付费周期结束；同一账号多设备多 IDE 通用。此前已买断的用户权益不变，永久有效。详见 [LICENSE.md](LICENSE.md)。
 
 ---
 
@@ -120,4 +120,4 @@ npx -y wiredag-mcp@latest explain --exp experiment.wiredag.yaml
 - Modules marked `deterministic: true` must declare any out-of-band file or env dependencies in `externalInputs` (or set `deterministic: false`) so content-addressed cache hits stay sound.
 - Runs 100% locally; zero code, YAML, or dataset rows are ever uploaded.
 
-7-day free trial, no sign-in required. After that, **WireDag Pro** is a one-time purchase: ¥59.9 / \$29.9 across unlimited devices and editors, no recurring subscription. https://zhiyuanv.com/wiredag.html
+WireDag needs **WireDag Pro**, a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), renewing automatically. First-time subscribers get a 7-day free trial: you sign the WeChat auto-renewal contract or enter a card, nothing is charged that day, and the first charge comes 7 days later. Cancel during the trial and you pay nothing; cancel any time later and access lasts to the end of the paid period. One account covers unlimited devices and editors. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/wiredag.html

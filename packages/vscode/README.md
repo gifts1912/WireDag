@@ -22,11 +22,11 @@
 
 需要 PATH 上安装 **Node.js 22.13 或更新版本**；Python 模块需要 `python3`（或 `uv`），原生模块需要对应编译器。
 
-## 🎁 免费试用与买断说明
+## 🎁 订阅与免费试用说明
 
-- **免登录免费试用 7 天**，开放全部功能。
-- 试用期满后一次性购买 **WireDag Pro**：¥59.9（微信支付）/ $29.9（银行卡），无按月订阅续费，同一账号在 VS Code、Cursor、Claude Code、Codex、Antigravity、DeepSeek Harness 多端多设备通用。可在画布内直接登录或购买，也可访问[官网购买入口](https://zhiyuanv.com/billing/purchase/wiredag-pro)。
-- 扩展商店标为「免费（free）」是因为安装与 7 天完整试用免费；试用到期后的买断激活在 WireDag 画布内完成。详见 [LICENSE.md](LICENSE.md)。
+- 使用画布需要开通 **WireDag Pro**：连续包月 ¥3.9 / 月（微信支付，自动续费），海外连续包年 $19.9 / 年（银行卡）。同一账号在 VS Code、Cursor、Claude Code、Codex、Antigravity、DeepSeek Harness 多端多设备通用。
+- **新用户首次订阅免费试用 7 天**：签约（或在结账页填卡）当天不扣费，7 天后才扣首期，试用期内取消不收费。可随时取消，取消后可用到已付费周期结束。此前已买断的用户权益不变，永久有效。
+- 扩展商店标为「免费（free）」是因为安装免费；开通与登录在 WireDag 画布内完成，也可访问[官网开通入口](https://zhiyuanv.com/billing/purchase/wiredag-pro)。详见 [LICENSE.md](LICENSE.md)。
 
 ---
 
@@ -50,5 +50,5 @@
 1. Open any `*.wiredag.yaml` file in your workspace, or run **`WireDag: Open Canvas`** from the Command Palette to create a starter experiment graph.
 2. Requires **Node.js 22.13 or newer** on your `PATH` (`python3` or `uv` for Python modules; matching compiler for native C++/Rust/Go modules).
 
-### Trial & Pricing
-**7-day free trial**, no sign-in needed. After that, **WireDag Pro** is a one-time purchase: ¥59.9 (WeChat Pay) or $29.9 (card), valid across all your devices and supported editors/agents with the same account. The Marketplace lists WireDag as free because installation and the 7-day trial are free; Pro activation happens inside the WireDag canvas or at [zhiyuanv.com](https://zhiyuanv.com/billing/purchase/wiredag-pro). See [LICENSE.md](LICENSE.md).
+### Pricing & Free Trial
+The canvas needs **WireDag Pro**, a subscription: ¥3.9 / month in mainland China (WeChat Pay) or $19.9 / year elsewhere (card), valid across all your devices and supported editors/agents with the same account. First-time subscribers get a **7-day free trial**: you sign the WeChat auto-renewal contract or enter a card, nothing is charged that day, and the first charge comes 7 days later. Cancel during the trial and you pay nothing; cancel any time later and access lasts to the end of the paid period. Earlier one-time purchases remain valid forever. The Marketplace lists WireDag as free because installation is free; subscribing and signing in happen inside the WireDag canvas or at [zhiyuanv.com](https://zhiyuanv.com/billing/purchase/wiredag-pro). See [LICENSE.md](LICENSE.md).

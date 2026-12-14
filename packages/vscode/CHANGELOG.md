@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- WireDag Pro is now a subscription (¥3.9 / month in mainland China, $19.9 / year elsewhere) with a 7-day free trial for first-time subscribers; the canvas needs Pro from the first use. Earlier one-time purchases remain valid forever.
+
 ## 0.2.0
 
 Trustworthy incremental runs.

@@ -18,5 +18,5 @@ dsh plugin --profile web add dsh-wiredag
 
 1. 打开右侧栏的新标签页（指南页），点击 **WireDag** 卡片，即可打开当前会话工作目录的可视化画布；预览项目内任意文件时，也可以点击右上角预览工具栏的 **`WireDag`** 按钮。
 2. Harness 本机进程需要 **Node.js 22.13 或更新版本**。Python 模块需要 `python3`（或 `uv`），原生模块需要相应编译器。
-3. 首次使用享有 **7 天免登录免费试用**；之后可在画布内一次买断 WireDag Pro。
+3. 使用画布需要开通 **WireDag Pro**（连续包月 ¥3.9 / 月，海外 $19.9 / 年），新用户首次订阅**免费试用 7 天**；在画布内登录或开通，可随时取消。
 4. 官方网站：https://zhiyuanv.com/wiredag.html
