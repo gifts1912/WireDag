@@ -56,7 +56,7 @@ dsh plugin --profile web add dsh-wiredag
 | **OpenAI Codex / ChatGPT** | `codex plugin marketplace add zhiyuanvision-lang/WireDag` 或在 `chatgpt.com/plugins` 上传 Release 中的 `wiredag-chatgpt-plugin.zip` |
 | **Google Antigravity** | 解压 GitHub Release 中的 `wiredag-antigravity-<版本>.zip` 并运行 `node install.mjs`（右侧辅助栏直出画布） |
 | **DeepSeek Harness** | `dsh plugin --profile web add dsh-wiredag`（右上角预览栏点击 `WireDag` 打开右侧栏画布） |
-| **任意标准 MCP 客户端 / 独立浏览器** | MCP stdio：`npx -y wiredag-mcp@latest mcp`（官方 Registry：`io.github.zhiyuanvision-lang/wiredag`）；浏览器画布：`npx -y wiredag-mcp@latest serve` |
+| **任意标准 MCP 客户端 / 独立浏览器** | MCP stdio：`npx -y wiredag-mcp@latest mcp`（官方 Registry：`com.zhiyuanv/wiredag`）；浏览器画布：`npx -y wiredag-mcp@latest serve` |
 
 ## 示例：流水线体检、增量续跑与重跑归因
 
