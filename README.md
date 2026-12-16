@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/WireDag/main/packages/vscode/images/icon.png" width="84" height="84" alt="WireDag Logo" />
+  <img src="https://raw.githubusercontent.com/gifts1912/WireDag/main/packages/vscode/images/icon.png" width="84" height="84" alt="WireDag Logo" />
   <h1>Visual Data Pipeline &amp; DAG Workflow · WireDag</h1>
   <p><strong>可视化工作流与数据管道增量重跑——告别脆弱胶水脚本与报错后全量重跑，把多语言脚本连成分层增量缓存的数据流水线</strong></p>
   <p><em>Visual data pipeline &amp; DAG workflow for coding agents: wire SQL, Python, C++, Rust, Go &amp; Shell modules with 0.0s Apache Arrow caching, 1s A/B node replay, and built-in contract/leakage auditing — 100% locally</em></p>
@@ -52,8 +52,8 @@ dsh plugin --profile web add dsh-wiredag
 | :--- | :--- |
 | **VS Code / Cursor / Windsurf / TRAE** | 扩展市场搜索 **`WireDag`** 安装（`wiredag.wiredag-vscode`），打开任意 `*.wiredag.yaml` 即显示可视化画布 |
 | **Claude Code（完整本地 MCP + 技能）** | `npx -y wiredag-mcp@latest install --claude`（或从 Releases 下载 `wiredag-claude-<版本>.zip` 执行 `claude --plugin-dir`） |
-| **Claude 官方插件目录（纯声明技能）** | `/plugin marketplace add zhiyuanvision-lang/WireDag` |
-| **OpenAI Codex / ChatGPT** | `codex plugin marketplace add zhiyuanvision-lang/WireDag` 或在 `chatgpt.com/plugins` 上传 Release 中的 `wiredag-chatgpt-plugin.zip` |
+| **Claude 官方插件目录（纯声明技能）** | `/plugin marketplace add gifts1912/WireDag` |
+| **OpenAI Codex / ChatGPT** | `codex plugin marketplace add gifts1912/WireDag` 或在 `chatgpt.com/plugins` 上传 Release 中的 `wiredag-chatgpt-plugin.zip` |
 | **Google Antigravity** | 解压 GitHub Release 中的 `wiredag-antigravity-<版本>.zip` 并运行 `node install.mjs`（右侧辅助栏直出画布） |
 | **DeepSeek Harness** | `dsh plugin --profile web add dsh-wiredag`（右上角预览栏点击 `WireDag` 打开右侧栏画布） |
 | **任意标准 MCP 客户端 / 独立浏览器** | MCP stdio：`npx -y wiredag-mcp@latest mcp`（官方 Registry：`com.zhiyuanv/wiredag`）；浏览器画布：`npx -y wiredag-mcp@latest serve` |
@@ -121,3 +121,13 @@ npx -y wiredag-mcp@latest explain --exp experiment.wiredag.yaml
 - Runs 100% locally; zero code, YAML, or dataset rows are ever uploaded.
 
 WireDag needs **WireDag Pro**, a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), renewing automatically. First-time subscribers get a 7-day free trial: you sign the WeChat auto-renewal contract or enter a card, nothing is charged that day, and the first charge comes 7 days later. Cancel during the trial and you pay nothing; cancel any time later and access lasts to the end of the paid period. One account covers unlimited devices and editors. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/wiredag.html
+
+---
+
+## More Local-First Tools by Zhiyuan Vision
+
+- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
+- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
+- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
+- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
+

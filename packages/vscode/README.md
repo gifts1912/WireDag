@@ -1,6 +1,6 @@
 # 可视化工作流与数据管道增量重跑 · WireDag (Visual Data Pipeline & DAG Workflow · WireDag)
 
-**[English Guide ↓](#english-guide) · [🌐 官方网站](https://zhiyuanv.com/wiredag.html) · [📦 GitHub Releases](https://github.com/zhiyuanvision-lang/WireDag/releases)**
+**[English Guide ↓](#english-guide) · [🌐 官方网站](https://zhiyuanv.com/wiredag.html) · [📦 GitHub Releases](https://github.com/gifts1912/WireDag/releases)**
 
 ![可视化工作流与数据管道增量重跑 · WireDag](https://www.zhiyuanv.com/gifs/demo-wiredag-zh.gif)
 
