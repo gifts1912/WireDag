@@ -74,7 +74,7 @@ npx -y wiredag-mcp@latest explain --exp experiment.wiredag.yaml
 - 声明为 `deterministic: true` 的模块若读取了未在 `externalInputs` 声明的外部可变文件、系统时钟或网络接口，内容寻址缓存将无法感知外部变化（请显式声明 `externalInputs` 或设为 `deterministic: false`）。
 - 100% 纯本机运行，源码、实验 YAML、Arrow 缓存表与运行日志均保存在本地工作区。
 
-使用 WireDag 需要开通 **WireDag Pro**：连续包月 ¥3.9 / 月（微信支付，自动续费），海外连续包年 \$19.9 / 年（银行卡）。新用户首次订阅免费试用 7 天：签约（或在结账页填卡）当天不扣费，7 天后才扣首期，试用期内取消不收费。可随时取消，取消后可用到已付费周期结束；同一账号多设备多 IDE 通用。此前已买断的用户权益不变，永久有效。详见 [LICENSE.md](LICENSE.md)。
+前 5 次免费使用，不用登录：两小时内在同一个工作区目录里看图、改图、运行、检查和回放算同一次，还没保存过的起步图不计次。之后处理新的试验图需要 **WireDag Pro**：一次买断终身有效，国内 ¥19.9（微信支付，购后 7 天内无理由全额退款），海外 \$5（银行卡，购后 7 天内无理由全额退款），无自动续费；同一账号多设备多 IDE 通用。画布里直接显示微信收款码，付款后立即开通，之后可以再绑定邮箱（在 Codex 里只提供登录）。详见 [LICENSE.md](LICENSE.md)。
 
 ---
 
@@ -120,14 +120,4 @@ npx -y wiredag-mcp@latest explain --exp experiment.wiredag.yaml
 - Modules marked `deterministic: true` must declare any out-of-band file or env dependencies in `externalInputs` (or set `deterministic: false`) so content-addressed cache hits stay sound.
 - Runs 100% locally; zero code, YAML, or dataset rows are ever uploaded.
 
-WireDag needs **WireDag Pro**, a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), renewing automatically. First-time subscribers get a 7-day free trial: you sign the WeChat auto-renewal contract or enter a card, nothing is charged that day, and the first charge comes 7 days later. Cancel during the trial and you pay nothing; cancel any time later and access lasts to the end of the paid period. One account covers unlimited devices and editors. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/wiredag.html
-
----
-
-## More Local-First Tools by Zhiyuan Vision
-
-- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
-- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
-- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
-- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
-
+Your first 5 uses are free, without sign-in: everything done in the same workspace folder within two hours is one use, and the starter graph never counts until you save it. After that, working on a new experiment needs **WireDag Pro**, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay, 7-day full refund) or \$5 elsewhere (card, 7-day full refund), with no subscription. The canvas shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards (in Codex the canvas only offers signing in). One account covers unlimited devices and editors. https://zhiyuanv.com/wiredag.html

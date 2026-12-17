@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/wiredag",
   "title": "Visual Data Pipeline & DAG Workflow · WireDag",
   "description": "Visual data pipeline & DAG workflow: rerun only affected steps via Arrow cache, catch data leakage.",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "websiteUrl": "https://zhiyuanv.com/wiredag.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/WireDag",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/WireDag",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "wiredag-mcp",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "transport": {
         "type": "stdio"
       },

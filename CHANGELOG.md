@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+## 0.2.7 (2026-12-17)
+
+- Update public repository and issue tracker links to `https://github.com/gifts1912`.
+
+- Free for your first 5 workspaces, without sign-in. Everything done in the same workspace folder within two hours is one use; the starter graph never counts until you save it.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards. In Codex the canvas only offers signing in.
+- Fixed: Google Antigravity rejected the `wiredag_propose_patch` tool because its input schema was not valid JSON Schema 2020-12.
+
 ## 0.2.6 (2026-12-15)
 
 - Domestic edition detection now selects Domestic (¥3.9 / month, WeChat Pay) whenever Chinese appears anywhere in the OS preferred language list (macOS `AppleLanguages`, Windows `User Profile\Languages` / `LocaleName`, Linux `LANGUAGE`), even when not the primary language, with `navigator.languages` fallback in client scripts.

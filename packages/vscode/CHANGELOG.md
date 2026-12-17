@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- WireDag Pro is now a subscription (¥3.9 / month in mainland China, $19.9 / year elsewhere) with a 7-day free trial for first-time subscribers; the canvas needs Pro from the first use. Earlier one-time purchases remain valid forever.
+- Free for your first 5 workspaces, without sign-in. Everything done in the same workspace folder within two hours is one use; the starter graph never counts until you save it.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards. In Codex the canvas only offers signing in.
 
 ## 0.2.0
 
