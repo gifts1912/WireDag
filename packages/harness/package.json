@@ -1,0 +1,108 @@
+{
+  "name": "dsh-wiredag",
+  "version": "0.2.8",
+  "description": "Visual data pipeline & DAG workflow: wire SQL, Python, C++, Rust, Go and Shell scripts into one pipeline, rerun only affected steps via Apache Arrow cache, compare A/B variants, catch data leakage. Local; VS Code, Cursor, Claude Code.",
+  "type": "module",
+  "homepage": "https://zhiyuanv.com/wiredag.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/WireDag.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "wiredag",
+    "visual data pipeline",
+    "data pipeline",
+    "dag workflow",
+    "pipeline",
+    "dag",
+    "workflow",
+    "可视化工作流",
+    "数据管道",
+    "增量重跑",
+    "visual workflow",
+    "modular workflow",
+    "visual pipeline",
+    "ml pipeline",
+    "ml workflow",
+    "incremental pipeline",
+    "incremental build",
+    "rerun",
+    "cache",
+    "data leakage",
+    "etl",
+    "dataflow",
+    "workflow engine",
+    "module orchestration",
+    "apache arrow",
+    "polyglot",
+    "sql",
+    "python",
+    "rust",
+    "golang",
+    "cpp",
+    "data science",
+    "machine learning",
+    "工作流",
+    "数据流水线",
+    "断点续跑",
+    "有向无环图",
+    "模块编排",
+    "数据穿越",
+    "增量缓存",
+    "airflow",
+    "prefect",
+    "dagster",
+    "dvc",
+    "kedro",
+    "snakemake",
+    "n8n",
+    "node-red",
+    "coding agent",
+    "ai agent",
+    "cursor",
+    "claude code",
+    "codex",
+    "deepseek",
+    "mcp",
+    "wiredag"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0",
+    "node": ">=22.13"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "wiredag.cjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
