@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2.8 (2026-12-17)
+
+- Fixed: the WireDag panel did not open in newer DeepSeek Harness versions (0.3.0 and its previews).
+
 ## 0.2.7 (2026-12-17)
 
 - Update public repository and issue tracker links to `https://github.com/gifts1912`.
