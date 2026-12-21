@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.2.9
+
+- Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
+- VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
+- An account that already has Pro is no longer handed an unpaid order.
+
+
 - Free for your first 5 workspaces, without sign-in. Everything done in the same workspace folder within two hours is one use; the starter graph never counts until you save it.
 - Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards. In Codex the canvas only offers signing in.
 

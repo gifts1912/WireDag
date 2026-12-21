@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wiredag",
   "displayName": "Visual Data Pipeline & DAG Workflow · WireDag",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "Visual data pipeline & DAG workflow: wire SQL, Python, C++, Rust, Go and Shell scripts into one pipeline, rerun only affected steps via Apache Arrow cache, compare A/B variants, catch data leakage. Local; VS Code, Cursor, Claude Code.",
   "author": {
     "name": "Zhiyuan Vision",
