@@ -1,6 +1,6 @@
 {
   "name": "wiredag",
-  "version": "0.2.13",
+  "version": "0.2.14",
   "logo": "./packages/vscode/images/icon.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
