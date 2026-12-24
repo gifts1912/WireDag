@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.15 (2026-12-23)
+
+- In DeepSeek Harness the AI can now use WireDag by itself: its tools are available in the conversation, with a skill that tells the AI when to call them. Before, WireDag was only a panel there.
+
 ## 0.2.14 (2026-12-23)
 
 - Recommendations of our other tools look the same everywhere: one card with an icon, a title and a line of text. A click anywhere on the card opens the product's page.
