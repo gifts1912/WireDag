@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.16 (2026-12-25)
+
+- DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- Fixed: the panel did not open in the DeepSeek Harness desktop app.
+- Pro purchases made on the website can be synced into the plugin with one click, and members are counted correctly.
+
 ## 0.2.15 (2026-12-23)
 
 - In DeepSeek Harness the AI can now use WireDag by itself: its tools are available in the conversation, with a skill that tells the AI when to call them. Before, WireDag was only a panel there.
