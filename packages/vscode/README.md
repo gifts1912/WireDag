@@ -25,7 +25,7 @@
 ## 🎁 价格与免费使用
 
 - **前 5 次免费，不用登录**：两小时内在同一个工作区目录里看图、改图、运行、检查和回放算同一次；还没保存过的起步图不计次。
-- 之后处理新的试验图需要 **WireDag Pro**：一次买断终身有效，国内 ¥19.9（微信支付，购后 7 天无理由退款），海外 $5（银行卡，购后 7 天无理由退款），无自动续费。同一账号在 VS Code、Cursor、Claude Code、Codex、Antigravity、DeepSeek Harness 多端多设备通用。
+- 之后处理新的试验图需要 **WireDag Pro**：一次买断终身有效，国内 ¥19.9（微信支付），海外 $5（银行卡），无自动续费。同一账号在 VS Code、Cursor、Claude Code、Codex、Antigravity、DeepSeek Harness 多端多设备通用。
 - 画布里直接显示微信收款码，付款后立即开通，之后可以再绑定邮箱。此前已买断的用户权益不变，永久有效。
 - 扩展商店标为「免费（free）」是因为安装免费；购买与登录在 WireDag 画布内完成，也可访问[官网开通入口](https://zhiyuanv.com/billing/purchase/wiredag-pro)。详见 [LICENSE.md](LICENSE.md)。
 
@@ -52,4 +52,4 @@
 2. Requires **Node.js 22.13 or newer** on your `PATH` (`python3` or `uv` for Python modules; matching compiler for native C++/Rust/Go modules).
 
 ### Free Uses & Pricing
-Your first 5 uses are free, without sign-in: everything done in the same workspace folder within two hours is one use, and the starter graph never counts until you save it. After that, working on a new experiment needs **WireDag Pro**, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay, 7-day full refund) or $5 elsewhere (card, 7-day full refund), valid across all your devices and supported editors/agents with the same account and no recurring subscription. The Marketplace lists WireDag as free because installation is free; the canvas shows the WeChat Pay code at once and Pro unlocks on payment, and linking an email comes afterwards. You can also buy or sign in at [zhiyuanv.com](https://zhiyuanv.com/billing/purchase/wiredag-pro). See [LICENSE.md](LICENSE.md).
+Your first 5 uses are free, without sign-in: everything done in the same workspace folder within two hours is one use, and the starter graph never counts until you save it. After that, working on a new experiment needs **WireDag Pro**, a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay) or $5 elsewhere (card), valid across all your devices and supported editors/agents with the same account and no recurring subscription. The Marketplace lists WireDag as free because installation is free; the canvas shows the WeChat Pay code at once and Pro unlocks on payment, and linking an email comes afterwards. You can also buy or sign in at [zhiyuanv.com](https://zhiyuanv.com/billing/purchase/wiredag-pro). See [LICENSE.md](LICENSE.md).

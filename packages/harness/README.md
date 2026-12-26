@@ -18,5 +18,5 @@ dsh plugin --profile web add dsh-wiredag
 
 1. Open a new tab in the right sidebar and pick the **WireDag** card on its guide page — or, while previewing any file of your project, click **`WireDag`** in the top-right preview toolbar — to open the canvas in the right sidebar.
 2. Requires **Node.js 22.13 or newer** for the Harness host process. Python modules need `python3` (or `uv`); native modules need the matching compiler.
-3. Your first 5 uses are free, without sign-in (everything done in the same working directory within two hours is one use). After that, a new experiment needs **WireDag Pro**, a one-time lifetime purchase (¥19.9 in mainland China or $5 elsewhere) with a **7-day full refund**; buy or sign in on the canvas.
+3. Your first 5 uses are free, without sign-in (everything done in the same working directory within two hours is one use). After that, a new experiment needs **WireDag Pro**, a one-time lifetime purchase (¥19.9 in mainland China or $5 elsewhere) with lifetime access; buy or sign in on the canvas.
 4. Website: https://zhiyuanv.com/wiredag.html
