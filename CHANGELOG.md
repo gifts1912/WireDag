@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.24 (2026-12-30)
+
+- Keep node selection during grouping and replay. The inspector moves below the graph in narrow panels, and the Run button has stronger contrast.
+- Show the cache path when a workspace is read-only. Non-interactive runs skip the price catalog while retaining entitlement checks.
+
 ## 0.2.20 (2026-12-30)
 
 - Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
